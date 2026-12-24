@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="preload" href="/fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=7">
+<link rel="stylesheet" href="/style.css?v=8">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -44,9 +44,10 @@
       <div>
         <p class="first">Write to <a href="mailto:support@framelight-studio.com">support@framelight-studio.com</a>.</p>
         <p>If something went wrong, add a report: in Framelight, choose <strong>Help ▸ Report a Problem…</strong> before
-        you quit the app, say what happened, save the report and attach it to your email.</p>
-        <p>The report holds what you wrote in it, facts about your Mac and the app, and the app’s steps and errors from
-        the last hour. It never holds your keys, your pictures or your prompts.</p>
+        you quit the app, say what happened, save the report and attach it to your email. If Framelight crashed, open it
+        again and do the same.</p>
+        <p>The report holds what you wrote in it, facts about your Mac and the app, the app’s steps and errors from the
+        last hour, and the last crash report if there is one. You can leave the last two out. It never holds your keys, your pictures or your prompts.</p>
         <nav class="jump" aria-label="On this page">
           <a href="#key">Getting a key</a>
           <a href="#trial">Trial and purchase</a>
@@ -78,13 +79,14 @@
           <p class="makes">Frames, clips, voices, music and sound effects</p>
           <ol>
             <li><strong>Open an account.</strong> Sign in at <a href="https://fal.ai">fal.ai</a> with a Google, GitHub or
-            Microsoft account. The account is free. Then add credit there.</li>
+            Microsoft account. The account is free. Then add credit there, under Billing.</li>
             <li><strong>Make a key.</strong> On <a href="https://fal.ai/dashboard/keys">fal.ai’s API Keys page</a>, press
             Add key. Name it Framelight and leave it at No expiration, or it stops working on the day it ends. API is already
             chosen: leave it. Further down, under Billing, tick Read next to Usage, so Framelight can show your credit.
             Press Create custom key.</li>
             <li><strong>Paste it into Framelight.</strong> Copy the key right away, because fal.ai shows it only once. Paste
-            it where Framelight asks for it, and save.</li>
+            it where Framelight asks for it, or any time in <strong>Framelight ▸ Settings… ▸ Providers</strong>, and
+            save.</li>
           </ol>
           <p>Framelight shows these steps as a short video too: <strong>Help ▸ Get Your fal Key</strong>, once you have
           picked fal.ai.</p>
@@ -97,8 +99,9 @@
             Higgsfield’s site for apps like Framelight. Then add credit there, under Billing.</li>
             <li><strong>Make a key.</strong> On <a href="https://open.higgsfield.ai/api-keys">Higgsfield’s API keys
             page</a>, create a key. It has two parts, an ID and a secret. Copy both right away.</li>
-            <li><strong>Paste it into Framelight.</strong> Paste both parts as one text, with a colon between them and no
-            spaces, and save: <code>your-ID:your-secret</code></li>
+            <li><strong>Paste it into Framelight.</strong> Paste both parts as one text, with a colon between them and
+            no spaces, where Framelight asks for it, or any time in <strong>Framelight ▸ Settings… ▸ Providers</strong>, and
+            save. It looks like this: <code>your-ID:your-secret</code></li>
           </ol>
           <p>Higgsfield doesn’t tell Framelight how much credit is left. You see it on Higgsfield’s site.</p>
         </div>
@@ -114,16 +117,17 @@
           <tr><th scope="row">Voices and lip sync</th><td class="yes">Yes</td><td>No</td></tr>
           <tr><th scope="row">Music and sound effects</th><td class="yes">Yes</td><td>No</td></tr>
           <tr><th scope="row">Larger, sharper pictures and clips</th><td class="yes">Yes</td><td>No</td></tr>
-          <tr><th scope="row">Cut-outs, and removing things from a clip</th><td class="yes">Yes</td><td>No</td></tr>
-          <tr><th scope="row">New light, another shape or slow motion for a clip</th><td class="yes">Yes</td><td>No</td></tr>
+          <tr><th scope="row">New light in a clip, or something taken out</th><td class="yes">With tools for it</td><td class="yes">In your words</td></tr>
+          <tr><th scope="row">Cut-outs, and another shape or slow motion for a clip</th><td class="yes">Yes</td><td>No</td></tr>
           <tr><th scope="row">A shot list from an idea, and pictures with web search</th><td class="yes">Yes</td><td>No</td></tr>
-          <tr><th scope="row">Photo styles</th><td>No</td><td class="yes">Yes</td></tr>
-          <tr><th scope="row">Trained characters, and characters built from choices</th><td>No</td><td class="yes">Yes</td></tr>
+          <tr><th scope="row">Higgsfield’s own photo styles</th><td>No</td><td class="yes">Yes</td></tr>
+          <tr><th scope="row">Characters trained on pictures, or built from a list of choices</th><td>No</td><td class="yes">Yes</td></tr>
           <tr><th scope="row">Ads with your product in them</th><td>No</td><td class="yes">Yes</td></tr>
           <tr><th scope="row">Your credit shown in Framelight</th><td class="yes">Yes</td><td>No</td></tr>
         </tbody>
       </table>
 
+      <p class="after">Your cast, places, props and Framelight’s 249 looks work with both.</p>
       <p class="after">Your provider bills your own account for what you make. Framelight shows the price before every paid
       click, sells no credits and takes no share. Each key stays in your Mac’s Keychain and goes only to its own provider.</p>
     </section>
@@ -134,8 +138,8 @@
         <p>Framelight is a free download. The 7&#8209;day trial starts when you click <strong>Start Free Trial</strong>, not when
         you download it. It costs nothing and doesn’t renew by itself.</p>
         <p>What you make is billed by your provider, during the trial too.</p>
-        <p>After the trial, one purchase of €39.99 keeps the Make buttons working for good. There is no subscription, and
-        every 1.x update is included. Planning, importing, playing and saving films always work, bought or not.</p>
+        <p>After the trial, one purchase of €39.99 lets you go on making pictures, clips and sounds. There is no
+        subscription, and every update of version&nbsp;1 is included. Planning, importing, playing and saving films always work, bought or not.</p>
         <p>Bought it on another Mac? Sign in with the same Apple Account, open <strong>Framelight ▸ Settings… ▸
         General</strong> and click <strong>Restore Purchases</strong>.</p>
         <p>Apple handles refunds, at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
@@ -162,8 +166,8 @@
           <p>Framelight can show it only for fal.ai; Higgsfield doesn’t share it. On fal.ai’s API Keys page, turn on Read next to Usage, under Billing, for your key.</p>
         </details>
         <details>
-          <summary>A run failed. Do I pay for it?</summary>
-          <p>Usually not. In the queue, each failed run says “not charged”, “usually not charged” or “may be charged”. Higgsfield doesn’t charge for runs that fail or that it refuses. fal.ai sometimes charges for a refused one. Your account there has the last word.</p>
+          <summary>Something I made failed. Do I pay for it?</summary>
+          <p>Usually not. Click <strong>Queue</strong> at the top right of the window: it lists everything you asked for, each one a run. A failed one says “not charged”, “usually not charged” or “may be charged”, or the amount if it was charged. Higgsfield doesn’t charge for runs that fail or that it refuses. fal.ai sometimes charges for a refused one. Your account there has the last word.</p>
         </details>
         <details>
           <summary>“The provider turned this request down”</summary>

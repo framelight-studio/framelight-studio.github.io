@@ -150,12 +150,13 @@ details p:not(:last-child) { padding-bottom: 12px; }
 .two ol { list-style: none; counter-reset: step; margin-top: 22px; padding: 0; }
 .two li { counter-increment: step; position: relative; padding-left: 38px; color: var(--ink-soft); text-wrap: pretty; }
 .two li::before { content: counter(step); position: absolute; left: 0; font-weight: 620; color: var(--tungsten-ink); }
-.two li strong { display: block; }
+.two li strong:first-child { display: block; }
 .two li + li { margin-top: 20px; }
 .two > div > p { margin-top: 22px; padding-left: 38px; color: var(--ink-soft); }
 .two > div > .makes { margin-top: 6px; padding-left: 0; }
 .two code { display: block; width: fit-content; margin-top: 10px; padding: 7px 12px; font: 500 16px/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--ink); background: #fff; border: 1px solid var(--studio-line); border-radius: 6px; }
 .keys .after { margin-top: clamp(36px, 4vw, 60px); max-width: 46em; color: var(--ink-soft); }
+.keys .after + .after { margin-top: 1em; }
 .text .foot { color: var(--ink-soft); }
 .text footer { border-top: 1px solid var(--studio-line); }
 .text .foot a:hover { color: var(--ink); }
@@ -191,7 +192,7 @@ details p:not(:last-child) { padding-bottom: 12px; }
   .price::after { content: ""; display: block; margin-top: 28px; aspect-ratio: 1; background: url("img/studio-tall.webp") 50% 100% / cover no-repeat; -webkit-mask: linear-gradient(transparent, #000 16%); mask: linear-gradient(transparent, #000 16%); }
   .facts { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   details p { padding-right: 0; }
-  .stage { min-height: 0; padding-top: 128vw; background: #0d0905 url("img/theatre-tall.webp") 50% 0 / 100% auto no-repeat; }
+  .stage { min-height: 0; padding-top: 128vw; background: linear-gradient(rgb(13 9 5 / .62) 0, rgb(13 9 5 / .62) 34vw, transparent 62vw) no-repeat, #0d0905 url("img/theatre-tall.webp") 50% 0 / 100% auto no-repeat; }
   .stage .line { padding-top: 60px; display: block; text-align: center; }
   .stage h2 { display: block; }
   .stage h2 span { display: block; width: auto; font-size: 32px; }
