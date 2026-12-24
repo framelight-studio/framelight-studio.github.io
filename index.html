@@ -7,9 +7,11 @@
 <meta name="description" content="Framelight is a Mac app for planning a film shot by shot and making its frames, clips and sound with AI, using your own fal.ai account. Free to try for 7 days, then €39.99 once.">
 <meta property="og:title" content="Framelight">
 <meta property="og:description" content="Plan your film shot by shot. Make it with AI. A Mac app, €39.99 once.">
-<meta property="og:image" content="https://framelight-studio.com/img/board.jpg">
-<meta name="theme-color" content="#0e0e10">
-<link rel="stylesheet" href="style.css?v=3">
+<meta property="og:image" content="https://framelight-studio.com/img/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=4">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -18,214 +20,210 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="./"><img src="icon-512.png" width="32" height="32" alt="">Framelight</a>
-    <nav class="nav" aria-label="Main">
-      <a href="#how">How it works</a>
+    <a class="brand" href="./"><img src="icon-512.png" width="30" height="30" alt="">Framelight</a>
+    <nav aria-label="Main">
+      <a class="more" href="#app">The app</a>
       <a href="#price">Price</a>
-      <a href="#questions">Questions</a>
+      <a class="more" href="#questions">Questions</a>
       <a href="support.html">Support</a>
-      <a class="pill" href="#price">Try it free</a>
     </nav>
   </div>
 </header>
 
 <main>
-<div class="wrap">
-  <div class="hero">
-    <p class="eyebrow">For the Mac</p>
-    <h1>Plan your film shot by shot.<br>Make it with AI.</h1>
-    <p class="lede">Describe each shot, make its frame, turn it into a clip, add voices and music, and play the whole
-    scene. Framelight runs on your own fal.ai account, so you pay only for what you make.</p>
-    <div class="cta">
-      <span class="store" aria-label="Coming soon to the Mac App Store">
-        <svg width="18" height="22" viewBox="0 0 18 22" aria-hidden="true"><path fill="currentColor" d="M14.6 11.7c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.3 0 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4zM12.1 4.1c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>
-        <span><small>Coming soon to the</small>Mac App Store</span>
-      </span>
-      <span class="trial">Free to try for 7 days · then €39.99 once, no subscription</span>
-    </div>
-  </div>
-  <div class="shot">
-    <img src="img/terraces.jpg" width="1552" height="970" alt="The Frame view: rice terraces at sunrise, with the shot's takes below and its settings on the right">
-    <div class="brackets" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-  </div>
-</div>
-
-<section id="how">
+<section class="opening">
   <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">How it works</p>
-      <h2>From an idea to a scene you can play</h2>
-      <p>Three views, one after the other. Each shot keeps its takes, so you can always go back to the one you liked.</p>
-    </div>
-
-    <div class="steps">
-      <div class="step">
-        <div class="text">
-          <span class="num">1</span>
-          <h3>Board: write the film</h3>
-          <p>Scenes and shots in order. Say what each shot shows, or import a shot list you already have.</p>
-          <ul>
-            <li>Your cast, places and props in one Library</li>
-            <li>Bring your own pictures and videos in as shots</li>
-          </ul>
-        </div>
-        <img class="frame-img" src="img/board.jpg" width="1552" height="970" loading="lazy" alt="The Board: three scenes, each shot with its frame and how many frames and clips it has">
-      </div>
-
-      <div class="step">
-        <div class="text">
-          <span class="num">2</span>
-          <h3>Frame: make the picture</h3>
-          <p>Generate the still for a shot. The same people, places and props come back from shot to shot, so the film
-          looks like one film.</p>
-          <ul>
-            <li>Every take kept; star the one you want</li>
-            <li>Paint over a part and say what should be there instead</li>
-          </ul>
-        </div>
-        <img class="frame-img" src="img/space.jpg" width="1552" height="970" loading="lazy" alt="The Frame view: a black hole bending the light of the stars, with its takes below">
-      </div>
-
-      <div class="step">
-        <div class="text">
-          <span class="num">3</span>
-          <h3>Motion: bring it to life</h3>
-          <p>Turn a frame into a clip, add lines for your characters and music under the scene, and play it from the
-          first shot to the last.</p>
-          <ul>
-            <li>Start and end frames, camera moves in plain words</li>
-            <li>Extend a clip, or upscale it to 1080p</li>
-            <li>Save the scene as a film</li>
-          </ul>
-        </div>
-        <img class="frame-img" src="img/motion.jpg" width="1552" height="970" loading="lazy" alt="The Motion view: a fisherman in a boat at night, the scene's clips above and below">
-      </div>
-    </div>
+    <h1>Plan your film shot by shot. <br>Make it with AI.</h1>
   </div>
-</section>
-
-<section class="band">
+  <div class="film">
+    <video id="film" muted loop playsinline preload="metadata" width="1600" height="670" aria-label="Five shots made in Framelight: a woman as a deep-sea diver, the same woman as a queen and in a silver racing car, an orange paper boat in the rain, and a whale swimming through an empty theatre"></video>
+    <i></i><i></i><i></i><i></i>
+  </div>
   <div class="wrap">
-    <div class="step">
-      <div class="text">
-        <p class="eyebrow">Looks</p>
-        <h2>A look for every scene</h2>
-        <p>Nearly 250 ready-made looks, from film stocks to lighting, and almost 400 settings for camera, lens, light
-        and style, each with a sample picture. Click one and the whole shot takes it on. A look only changes the style; it never adds things to your picture.</p>
-      </div>
-      <img class="frame-img" src="img/looks.jpg" width="1552" height="970" loading="lazy" alt="The look picker over a car in the rain, with looks such as rain-soaked neon noir and wheat-field golden hour">
+    <div class="under">
+      <span>Every shot in this film was made in Framelight.</span>
+      <button type="button" id="hold" hidden>Pause</button>
+    </div>
+    <div class="intro">
+      <p>Framelight is a Mac app for anyone with a film in mind and no crew. Write down the shots, make a picture for
+      each, set it in motion, add voices and music, and play the scene.</p>
+      <p class="when"><strong>Coming soon to the Mac App Store</strong>
+      <span>Free to try for 7 days, then €39.99 once. No subscription.</span></p>
     </div>
   </div>
 </section>
 
 <section>
+  <div class="wrap lead">
+    <h2>Cast someone once. Use them in every shot.</h2>
+    <p>Odette doesn’t exist. She was described once, went into the project’s cast, and then played every part she was
+    given. Places and props are kept the same way, so a film looks like one film.</p>
+  </div>
+  <div class="parts">
+    <figure><img src="img/odette-chair.webp" width="900" height="1197" loading="lazy" alt="Odette, a woman of about seventy with white curls, on a wooden chair in a photo studio"><figcaption>On a chair, in a mustard cardigan</figcaption></figure>
+    <figure><img src="img/odette-race.webp" width="900" height="1197" loading="lazy" alt="Odette at the wheel of a silver racing car on a salt flat"><figcaption>Racing over a salt flat in the 1950s</figcaption></figure>
+    <figure><img src="img/odette-dive.webp" width="900" height="1197" loading="lazy" alt="Odette under water in an old copper diving helmet"><figcaption>Diving in an old copper helmet</figcaption></figure>
+    <figure><img src="img/odette-queen.webp" width="900" height="1197" loading="lazy" alt="Odette as a queen on a golden throne by candle light"><figcaption>A queen, by candle light</figcaption></figure>
+  </div>
+</section>
+
+<section class="app" id="app">
   <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">Made to be clear</p>
+    <div class="lead">
+      <h2>From the first note to a scene you can play</h2>
+      <p>Follow one shot, the racing car, through the app’s three views. It keeps all its takes on the way, so the one
+      you liked on Tuesday is still there on Friday.</p>
+    </div>
+
+    <div class="view">
+      <div class="pan"><img class="shot" src="img/board.webp" width="1840" height="1089" loading="lazy" alt="The Board of a film called Busy Week: three scenes with their shots, one of them still only words"></div>
+      <div class="said">
+        <h3>Board</h3>
+        <p>See the whole film before you make any of it.</p>
+        <p>Scenes and shots stand in order, some as pictures, some still as words. Start from scratch, import a shot
+        list, or bring in your own pictures and videos.</p>
+      </div>
+    </div>
+
+    <div class="view">
+      <div class="pan"><img class="shot" src="img/frame.webp" width="1840" height="1089" loading="lazy" alt="The Frame view: Odette in the racing car, two takes below, and on the right the words for the shot and the price of the next frame"></div>
+      <div class="said">
+        <h3>Frame</h3>
+        <p>Get the picture right first.</p>
+        <p>Say what happens, choose the look, the lens and the light, and make as many takes as you need. If one corner
+        is wrong, paint over it and say what should be there.</p>
+      </div>
+    </div>
+
+    <div class="view">
+      <div class="pan"><img class="shot" src="img/motion.webp" width="1840" height="1089" loading="lazy" alt="The Motion view: the racing car as a clip, the scene's other clips in a strip above it, and the music under them"></div>
+      <div class="said">
+        <h3>Motion</h3>
+        <p>Then let it move.</p>
+        <p>A clip starts on the frame you chose. Give people lines to speak, put music under the scene, extend a clip or
+        make it sharper, and save the scene as a film.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wall" aria-labelledby="looks">
+  <div>
+    <h2 id="looks">249 looks</h2>
+    <p>These are all of them. Click one and the whole shot takes it on. A look changes the style, never what is in the
+    picture.</p>
+  </div>
+  <picture>
+    <source media="(max-width: 760px)" srcset="img/looks-tall.webp" width="960" height="1800">
+    <img src="img/looks-wide.webp" width="2520" height="1575" loading="lazy" alt="A wall of 249 small sample pictures, sorted from black and white through reds, golds and greens to blues">
+  </picture>
+</section>
+
+<div class="studio">
+  <section class="price" id="price">
+    <div class="wrap">
+      <div class="say">
+        <h2>€39.99, once</h2>
+        <p>Download it for free and try everything for 7 days. If you like it, buy it once. There is no subscription, and
+        every 1.x update is included.</p>
+        <p>Planning, importing, playing and saving films stay free, whether you buy it or not.</p>
+        <p class="soon">Coming soon to the Mac App Store</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="plain">
+      <div>
+        <h2>What you make is paid at cost</h2>
+        <p>The AI models run at fal.ai, on your own account there. You pay fal.ai’s prices directly. Framelight sells no
+        credits and takes no share. <a href="support.html#key">How to get a key</a></p>
+      </div>
+      <div>
+        <table class="costs">
+          <tr><th scope="row">A frame <span>in standard size</span></th><td>$0.01 to $0.06</td></tr>
+          <tr><th scope="row">A 5-second clip <span>in 720p</span></th><td>$0.30 to $2.60</td></tr>
+          <tr><th scope="row">$10 of credit <span>with Nano Banana 3, the model new shots start with</span></th><td>about 180 frames</td></tr>
+        </table>
+        <p class="note">fal.ai’s prices in December 2026; what you pay depends on the model you choose. A button that costs money shows its price before you click it.</p>
+      </div>
+    </section>
+
+    <section class="plain">
       <h2>No surprises</h2>
-    </div>
-    <div class="grid">
-      <div class="card">
-        <div class="icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5c-.4-1-1.4-1.5-2.5-1.5-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1.1 0-2.1-.5-2.5-1.5M12 6v2M12 16v2"/></svg></div>
-        <h3>The price before every click</h3>
-        <p>Every Make button shows what it costs, and the cost log lists every charge by shot, project and day. Give a project a budget and see what's left.</p>
-      </div>
-      <div class="card">
-        <div class="icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></div>
-        <h3>Strong models, one key</h3>
-        <p>Image, video and voice models on fal.ai, picked for quality. Framelight chooses a good one for each job; you
-        can change it, and read or edit the words it sends.</p>
-      </div>
-      <div class="card">
-        <div class="icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
-        <h3>Your work stays on your Mac</h3>
-        <p>No account, no server, no tracking. Projects are files you save where you like.</p>
-      </div>
-      <div class="card">
-        <div class="icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg></div>
-        <h3>Undo everything</h3>
-        <p>Every change can be undone, and every made picture and clip stays in its shot until you remove it.</p>
-      </div>
-    </div>
-  </div>
-</section>
+      <dl class="facts">
+        <div><dt>Your work stays on your Mac</dt><dd>No account, no server, no tracking. Projects are files, and you save them where you like.</dd></div>
+        <div><dt>You read what is sent</dt><dd>The words that go to a model can be seen and changed before you pay for them.</dd></div>
+        <div><dt>Every cent is listed</dt><dd>The cost log shows each charge by shot and day. Give a project a budget and see what is left.</dd></div>
+        <div><dt>Nothing gets lost</dt><dd>Every change can be undone, and every take stays in its shot until you remove it.</dd></div>
+      </dl>
+    </section>
 
-<section id="price" class="band">
-  <div class="wrap">
-    <div class="price">
+    <section class="plain" id="questions">
+      <h2>Questions</h2>
       <div>
-        <p class="eyebrow">Price</p>
-        <div class="amount">€39.99 <span>once</span></div>
-        <p class="muted">A free download. Try everything for 7 days, then buy once.</p>
-        <ul class="check">
-          <li>No subscription</li>
-          <li>Every 1.x update free</li>
-          <li>Planning, importing, playing and saving films always free, bought or not</li>
-        </ul>
-        <span class="soon">Coming soon to the Mac App Store</span>
+        <details>
+          <summary>Which Macs does it run on?</summary>
+          <p>macOS 15 Sequoia or later, on Apple silicon and Intel Macs.</p>
+        </details>
+        <details>
+          <summary>What is fal.ai, and why do I need it?</summary>
+          <p>fal.ai runs the AI models that make the pictures, clips and voices. With your own account you pay its prices
+          directly, with nothing added, and you can see every charge on fal.ai.</p>
+        </details>
+        <details>
+          <summary>Can I use Framelight without making AI pictures?</summary>
+          <p>Yes. Planning, importing your own pictures and videos, trimming, playing and saving a scene as a film all
+          work without fal.ai, before and after the trial.</p>
+        </details>
+        <details>
+          <summary>What happens after the 7 days?</summary>
+          <p>The Make buttons ask you to buy Framelight. Your projects stay yours: you can open, play and save them as
+          films any time.</p>
+        </details>
+        <details>
+          <summary>Who owns what I make?</summary>
+          <p>You do, under fal.ai’s terms and each model’s licence. Framelight claims nothing.</p>
+        </details>
+        <details>
+          <summary>Does Framelight see my projects or my key?</summary>
+          <p>No. There is no Framelight server. Your key stays in your Mac’s Keychain and goes only to fal.ai. See the
+          <a href="privacy.html">privacy policy</a>.</p>
+        </details>
       </div>
-      <div>
-        <h3>What you pay fal.ai, for what you make</h3>
-        <div class="costs">
-          <span>A frame</span><span>about €0.04</span>
-          <span>A 5-second clip</span><span>about €0.30–1.00</span>
-          <span>$10 of fal credit</span><span>some 250 frames</span>
-        </div>
-        <p class="muted small">Framelight never sells credits and takes no share. You need a free fal.ai account and a
-        key; the app shows you how in three steps (<a href="support.html#key">or read them here</a>).</p>
-      </div>
-    </div>
+    </section>
   </div>
-</section>
-
-<section id="questions">
-  <div class="wrap narrow">
-    <h2 style="margin-bottom: 28px;">Questions</h2>
-    <details>
-      <summary>Which Macs does it run on?</summary>
-      <p>macOS 15 Sequoia or later, on Apple silicon and Intel Macs.</p>
-    </details>
-    <details>
-      <summary>What is fal.ai, and why do I need it?</summary>
-      <p>fal.ai runs the AI models that make the pictures, clips and voices. With your own account you pay its prices
-      directly, with nothing added, and you can see every charge on fal.ai.</p>
-    </details>
-    <details>
-      <summary>Can I use Framelight without making AI pictures?</summary>
-      <p>Yes. Planning, importing your own pictures and videos, trimming, playing and saving a scene as a film all work
-      without fal.ai, before and after the trial.</p>
-    </details>
-    <details>
-      <summary>What happens after the 7 days?</summary>
-      <p>The Make buttons ask you to buy Framelight. Your projects stay yours: you can open, play and save them as films
-      any time.</p>
-    </details>
-    <details>
-      <summary>Who owns what I make?</summary>
-      <p>You do, under fal.ai's terms and each model's licence. Framelight claims nothing.</p>
-    </details>
-    <details>
-      <summary>Does Framelight see my projects or my key?</summary>
-      <p>No. There is no Framelight server. Your key stays in your Mac's Keychain and goes only to fal.ai. See the
-      <a href="privacy.html">privacy policy</a>.</p>
-    </details>
-  </div>
-</section>
+</div>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div>
-      <div style="color: var(--fg); font-weight: 600;">Framelight</div>
-      <div>framelight@hotmail.com</div>
-      <div>© 2026 Framelight</div>
-    </div>
-    <nav class="links" aria-label="Footer">
+<footer class="stage">
+  <div class="wrap line"><h2><span>Your imagination.</span> <span>Your studio.</span></h2></div>
+  <div class="wrap foot">
+    <span>© 2026 Framelight</span>
+    <span>framelight@hotmail.com</span>
+    <nav aria-label="Footer">
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
       <a href="terms.html">Terms</a>
     </nav>
   </div>
 </footer>
+
+<script>
+(function () {
+  var film = document.getElementById('film'), hold = document.getElementById('hold');
+  var name = matchMedia('(max-width: 760px)').matches ? 'media/film-tall' : 'media/film-wide';
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function word() { hold.textContent = film.paused ? 'Play' : 'Pause'; }
+  film.poster = name + '.webp';
+  film.src = name + '.mp4';
+  hold.hidden = false;
+  hold.onclick = function () { film.paused ? film.play() : film.pause(); };
+  film.onplay = film.onpause = word;
+  word();
+  if (!still) { var p = film.play(); if (p) p.catch(word); }
+})();
+</script>
+<noscript><style>.film video { background: url("media/film-wide.webp") 50% / cover; }</style></noscript>
 </body>
 </html>
