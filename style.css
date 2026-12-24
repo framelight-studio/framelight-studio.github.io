@@ -135,15 +135,6 @@ details p:not(:last-child) { padding-bottom: 12px; }
 
 /* Getting a key: the two providers side by side, as the app shows them */
 .keys { border-top: 1px solid var(--studio-line); padding-bottom: clamp(44px, 5vw, 84px); scroll-margin-top: 8px; }
-.which { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: clamp(48px, 5.5vw, 88px); scroll-margin-top: 16px; }
-.which caption { text-align: left; font-weight: 620; font-size: 21px; padding-bottom: 14px; }
-.which th, .which td { text-align: left; padding: 11px 16px 11px 0; border-bottom: 1px solid var(--studio-line); vertical-align: baseline; }
-.which th { font-weight: 400; }
-.which tr > :first-child { width: 58%; }
-.which thead th { font-weight: 620; }
-.which thead > tr > * { border-bottom: 2px solid var(--ink); }
-.which td { color: var(--ink-soft); }
-.which .yes { color: var(--ink); font-weight: 620; }
 .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px clamp(32px, 6vw, 104px); margin-top: clamp(4px, 1vw, 16px); }
 .two > div { border-top: 2px solid var(--ink); padding-top: 18px; scroll-margin-top: 16px; }
 .two h3 { font-size: clamp(22px, 1.9vw, 28px); font-stretch: 118%; letter-spacing: -0.02em; }
@@ -156,7 +147,6 @@ details p:not(:last-child) { padding-bottom: 12px; }
 .two > div > .makes { margin-top: 6px; padding-left: 0; }
 .two code { display: block; width: fit-content; margin-top: 10px; padding: 7px 12px; font: 500 16px/1.4 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--ink); background: #fff; border: 1px solid var(--studio-line); border-radius: 6px; }
 .keys .after { margin-top: clamp(36px, 4vw, 60px); max-width: 46em; color: var(--ink-soft); }
-.keys .after + .after { margin-top: 1em; }
 .text .foot { color: var(--ink-soft); }
 .text footer { border-top: 1px solid var(--studio-line); }
 .text .foot a:hover { color: var(--ink); }
@@ -174,9 +164,6 @@ details p:not(:last-child) { padding-bottom: 12px; }
   .top nav a, .foot nav a { padding-block: 11px; }
   .under button { padding: 11px 0 11px 16px; }
   .two { grid-template-columns: minmax(0, 1fr); }
-  .which { font-size: 16px; }
-  .which th, .which td { padding-right: 10px; }
-  .which tr > :first-child { width: 50%; }
   .film video { aspect-ratio: 4 / 5; }
   .intro, .lead, .plain { grid-template-columns: minmax(0, 1fr); }
   .parts { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 26px; }
