@@ -5,13 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Framelight: plan your film, make it with AI</title>
 <meta name="description" content="Framelight is a Mac app for planning a film shot by shot and making its frames, clips and sound with AI, using your own fal.ai or Higgsfield account. Free to try for 7 days, then €39.99 once.">
+<link rel="canonical" href="https://framelight-studio.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://framelight-studio.com/">
 <meta property="og:title" content="Framelight">
 <meta property="og:description" content="Plan your film shot by shot. Make it with AI. A Mac app, €39.99 once.">
 <meta property="og:image" content="https://framelight-studio.com/img/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Odette in an old copper diving helmet under water, a whale behind her">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -20,7 +26,7 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="./"><img src="icon-512.png" width="30" height="30" alt="">Framelight</a>
+    <a class="brand" href="./"><img src="icon-96.png" width="30" height="30" alt="">Framelight</a>
     <nav aria-label="Main">
       <a class="more" href="#app">The app</a>
       <a href="#price">Price</a>
@@ -110,7 +116,7 @@
 <section class="wall" aria-labelledby="looks">
   <div>
     <h2 id="looks">249 looks</h2>
-    <p>These are all of them. Click one and the whole shot takes it on. A look changes the style, never what is in the
+    <p>These are all of them. Click one and the whole shot takes it on. It changes the style, never what is in the
     picture.</p>
   </div>
   <picture>
@@ -124,7 +130,7 @@
     <div class="wrap">
       <div class="say">
         <h2>€39.99, once</h2>
-        <p>Download it for free and try everything for 7 days. If you like it, buy it once. There is no subscription, and
+        <p>Download it for free and try the whole app for 7 days. If you like it, buy it once. There is no subscription, and
         every 1.x update is included.</p>
         <p>Planning, importing, playing and saving films stay free, whether you buy it or not.</p>
         <p class="soon">Coming soon to the Mac App Store</p>
@@ -138,8 +144,9 @@
       <div>
         <p>The AI models run at fal.ai or Higgsfield: you pick one, and you can switch. You use your own account there and
         pay its prices directly. Framelight sells no credits and takes no share.</p>
-        <p>A button that costs money shows its price before you click it. <a href="support.html#key">How to get a
-        key</a></p>
+        <p>That is so in the trial too. A button that costs money shows its price before you click it.</p>
+        <p>You connect your account with a key, a long password that the provider makes for you.
+        <a href="support.html#key">How to get a key</a></p>
       </div>
     </section>
 
@@ -147,9 +154,9 @@
       <h2>No surprises</h2>
       <dl class="facts">
         <div><dt>Your work stays on your Mac</dt><dd>No account, no server, no tracking. Projects are files, and you save them where you like.</dd></div>
-        <div><dt>You read what is sent</dt><dd>The words that go to a model can be seen and changed before you pay for them.</dd></div>
-        <div><dt>Every cent is listed</dt><dd>The cost log shows each charge by shot and day. Give a project a budget and see what is left.</dd></div>
-        <div><dt>Nothing gets lost</dt><dd>Every change can be undone, and every take stays in its shot until you remove it.</dd></div>
+        <div><dt>You read what is sent</dt><dd>For frames, clips and music, you can read and change the words the model gets before you pay.</dd></div>
+        <div><dt>You see what you spend</dt><dd>Every take shows what it cost, and the app adds up today and the whole project. Give a project a budget, and Framelight asks before it goes over.</dd></div>
+        <div><dt>Nothing gets lost</dt><dd>Undo works in the whole film, and every take stays in its shot until you remove it.</dd></div>
       </dl>
     </section>
 
@@ -167,9 +174,9 @@
         </details>
         <details>
           <summary>fal.ai or Higgsfield: which one should I take?</summary>
-          <p>With fal.ai, everything in the app works. Higgsfield makes and edits frames and clips, with picture styles and
-          trained characters of its own. Spoken lines, lip sync, music, sound effects, cut-outs and sharper pictures and
-          clips need fal.ai.</p>
+          <p>Both make and edit frames and clips. fal.ai also makes voices, lip sync, music and sound effects, and sharper
+          pictures and clips. Higgsfield has photo styles, trained characters and ads of its own.
+          <a href="support.html#compare">Compare them</a></p>
           <p>You can have a key for both and switch in Settings. Every shot remembers its model for each.</p>
         </details>
         <details>
@@ -201,7 +208,7 @@
   <div class="wrap line"><h2><span>Your imagination.</span> <span>Your studio.</span></h2></div>
   <div class="wrap foot">
     <span>© 2026 Framelight</span>
-    <span>framelight@hotmail.com</span>
+    <span><a href="mailto:support@framelight-studio.com">support@framelight-studio.com</a></span>
     <nav aria-label="Footer">
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
@@ -214,9 +221,10 @@
 (function () {
   var film = document.getElementById('film'), hold = document.getElementById('hold');
   var name = matchMedia('(max-width: 760px)').matches ? 'media/film-tall' : 'media/film-wide';
-  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData);
   function word() { hold.textContent = film.paused ? 'Play' : 'Pause'; }
   film.poster = name + '.webp';
+  if (still) film.preload = 'none';
   film.src = name + '.mp4';
   hold.hidden = false;
   hold.onclick = function () { film.paused ? film.play() : film.pause(); };
