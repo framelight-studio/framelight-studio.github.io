@@ -1,13 +1,13 @@
-/* The menu. Wide windows: Features and Help open a list each, one at a time. Phones: one Menu button opens everything.
+/* The menu. Wide windows: Features and Help open a list each, one at a time. Phones: one Menu button; Features and Help open in place.
    It is made of <details>, so it opens and closes without this file too; this only puts it in the right shape and closes it. */
 (function () {
   var menu = document.querySelector('.menu'), subs = [].slice.call(menu.querySelectorAll('.sub')), small = matchMedia('(max-width: 940px)');
   function shape() {
     menu.open = !small.matches;
-    subs.forEach(function (s) { s.open = small.matches; s.firstElementChild.tabIndex = small.matches ? -1 : 0; });
+    subs.forEach(function (s) { s.open = false; });
   }
   function shut(back) {
-    if (small.matches) { if (menu.open) { menu.open = false; if (back) menu.firstElementChild.focus(); } return; }
+    if (small.matches) { if (menu.open) { shape(); if (back) menu.firstElementChild.focus(); } return; }
     subs.forEach(function (s) { if (s.open) { s.open = false; if (back) s.firstElementChild.focus(); } });
   }
   shape();
