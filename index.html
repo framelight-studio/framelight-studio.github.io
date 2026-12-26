@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=15">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -26,15 +26,42 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="./"><img src="icon-96.png" width="30" height="30" alt="">Framelight</a>
-    <nav aria-label="Main">
-      <a class="more" href="#app">The app</a>
-      <a href="#price">Price</a>
-      <a class="more" href="#questions">Questions</a>
-      <a href="support.html">Support</a>
-    </nav>
+    <a class="brand" href="/"><img src="/icon-96.png" width="30" height="30" alt="">Framelight</a>
+    <details class="menu" open>
+      <summary>Menu</summary>
+      <nav aria-label="Main">
+        <details class="sub">
+          <summary>Features</summary>
+          <ul class="panel wide">
+            <li><a href="/features.html#board"><b>Board</b> <span>Your scenes and shots in order, as pictures or still as words.</span></a></li>
+            <li><a href="/features.html#cast"><b>Cast, places and props</b> <span>Describe someone once and use them in every shot.</span></a></li>
+            <li><a href="/features.html#frame"><b>Frame</b> <span>Make the picture for a shot, and paint over what is wrong.</span></a></li>
+            <li><a href="/features.html#looks"><b>Looks and settings</b> <span>249 looks and 389 settings, each picked by its picture.</span></a></li>
+            <li><a href="/features.html#motion"><b>Motion</b> <span>Turn a picture or your words into a clip, and change it later.</span></a></li>
+            <li><a href="/features.html#sound"><b>Voices and music</b> <span>Lines to speak and music for a scene, with fal.ai and kie.ai.</span></a></li>
+            <li><a href="/features.html#save"><b>The finished film</b> <span>Play a scene and save it as an MP4 file on your Mac.</span></a></li>
+            <li><a href="/features.html#all"><b>All features</b> <span>The whole list, with a note where only some providers can do it.</span></a></li>
+          </ul>
+        </details>
+        <a class="one" href="/providers.html">AI providers</a>
+        <a class="one" href="/#price">Price</a>
+        <details class="sub">
+          <summary>Help</summary>
+          <ul class="panel">
+            <li><a href="/support.html#start"><b>Your first film</b> <span>Seven steps from an empty project to a film you can play.</span></a></li>
+            <li><a href="/support.html#key"><b>Getting a key</b> <span>Connect your account at fal.ai, Higgsfield or kie.ai.</span></a></li>
+            <li><a href="/support.html#trial"><b>Trial and purchase</b> <span>What is free, what needs the purchase, and a second Mac.</span></a></li>
+            <li><a href="/support.html#problems"><b>When something goes wrong</b> <span>The app’s messages, and what to do about each.</span></a></li>
+            <li><a href="/#questions"><b>Questions</b> <span>Which Macs, which provider, who owns what you make.</span></a></li>
+            <li><a href="/support.html#contact"><b>Contact</b> <span>Write to us, with a report from the app if you like.</span></a></li>
+          </ul>
+        </details>
+        <span class="soon">Coming soon to the Mac App Store</span>
+      </nav>
+    </details>
   </div>
 </header>
+<script src="/menu.js?v=15"></script>
 
 <main>
 <section class="opening">
@@ -63,7 +90,8 @@
   <div class="wrap lead">
     <h2>Cast someone once. Use them in every shot.</h2>
     <p>Odette doesn’t exist. She was described once, went into the project’s cast, and then played every part she was
-    given. Places and props are kept the same way, so a film looks like one film.</p>
+    given. Places and props are kept the same way, so a film looks like one film.
+    <a href="/features.html#cast">See how the cast works</a></p>
   </div>
   <div class="parts">
     <figure><img src="img/odette-chair.webp" width="900" height="1197" loading="lazy" alt="Odette, a woman of about seventy with white curls, on a wooden chair in a photo studio"><figcaption>On a chair, in a mustard cardigan</figcaption></figure>
@@ -87,7 +115,7 @@
         <h3>Board</h3>
         <p>See the whole film before you make any of it.</p>
         <p>Scenes and shots stand in order, some as pictures, some still as words. Start from scratch, import a shot
-        list, or bring in your own pictures and videos.</p>
+        list, or bring in your own pictures and videos. <a href="/features.html#board">See the Board at work</a></p>
       </div>
     </div>
 
@@ -97,7 +125,7 @@
         <h3>Frame</h3>
         <p>Get the picture right first.</p>
         <p>Say what happens, choose the look, the lens and the light, and make as many takes as you need. If one corner
-        is wrong, paint over it and say what should be there.</p>
+        is wrong, paint over it and say what should be there. <a href="/features.html#frame">See Frame at work</a></p>
       </div>
     </div>
 
@@ -106,18 +134,20 @@
       <div class="said">
         <h3>Motion</h3>
         <p>Then let it move.</p>
-        <p>A clip starts on the frame you chose. Give people lines to speak, put music under the scene, extend a clip or
-        make it sharper, and save the scene as a film.</p>
+        <p>A clip starts on the frame you chose. Extend it, put your own music under the scene and save it all as a film. With
+        fal.ai or kie.ai people also speak in voices you pick, and the app makes the music.
+        <a href="/features.html#motion">See Motion at work</a></p>
       </div>
     </div>
+    <p class="go"><a href="/features.html">Everything the app can do</a></p>
   </div>
 </section>
 
 <section class="wall" aria-labelledby="looks">
   <div>
     <h2 id="looks">249 looks</h2>
-    <p>These are all of them. Click one and the whole shot takes it on. A look is only about style: it
-    asks for nothing new in the picture.</p>
+    <p>These are all of them. Click one, and your next frame has its light, color, film and camera. A look is about
+    style; some also set a framing. <a href="/features.html#looks">See how to pick one</a></p>
   </div>
   <picture>
     <source media="(max-width: 760px)" srcset="img/looks-tall.webp" width="960" height="1800">
@@ -146,7 +176,7 @@
         pay its prices, with nothing added. Framelight sells no credits and takes no share.</p>
         <p>That is so in the trial too. A button that costs money shows its price before you click it.</p>
         <p>You connect your account with a key, a long password that the provider makes for you.
-        <a href="support.html#key">How to get a key</a></p>
+        Read <a href="/providers.html">what each provider does</a> and <a href="/support.html#key">how to get a key</a>.</p>
       </div>
     </section>
 
@@ -175,10 +205,10 @@
         </details>
         <details>
           <summary>fal.ai, Higgsfield or kie.ai: which one should I take?</summary>
-          <p>All three make and edit frames and clips. fal.ai and kie.ai also make voices, lip sync, music and sound effects,
-          and sharper pictures and clips. fal.ai has the most tools for changing a clip, such as slow motion and new light.
-          Higgsfield has photo styles, trained characters and ads of its own.</p>
-          <p>You can have a key for each and switch in Settings. Every shot remembers its model for each.</p>
+          <p>All three make and edit frames and clips. For voices, lip sync and music take fal.ai or kie.ai. For photo
+          styles, trained characters and ads take Higgsfield. The page about <a href="/providers.html">AI providers</a>
+          has the rest.</p>
+          <p>You can have a key for each and switch at the top of the window. Every shot remembers its model for each.</p>
         </details>
         <details>
           <summary>Can I use Framelight without making AI pictures?</summary>
@@ -206,15 +236,15 @@
 </main>
 
 <footer class="stage">
-  <div class="wrap line"><h2><span>Your imagination.</span> <span>Your studio.</span></h2></div>
+  <div class="scene"><div class="wrap line"><h2><span>Your imagination.</span> <span>Your studio.</span></h2></div></div>
   <div class="wrap foot">
-    <span>© 2026 Framelight</span>
-    <span><a href="mailto:support@framelight-studio.com">support@framelight-studio.com</a></span>
-    <nav aria-label="Footer">
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
+    <nav aria-label="All pages">
+      <div><h3>Framelight</h3><ul><li><a href="/features.html">All features</a></li><li><a href="/providers.html">AI providers</a></li><li><a href="/#price">Price</a></li><li><a href="/#questions">Questions</a></li></ul></div>
+      <div><h3>Features</h3><ul><li><a href="/features.html#board">Board</a></li><li><a href="/features.html#cast">Cast, places and props</a></li><li><a href="/features.html#frame">Frame</a></li><li><a href="/features.html#looks">Looks and settings</a></li><li><a href="/features.html#motion">Motion</a></li><li><a href="/features.html#sound">Voices and music</a></li><li><a href="/features.html#save">The finished film</a></li></ul></div>
+      <div><h3>Help</h3><ul><li><a href="/support.html#start">Your first film</a></li><li><a href="/support.html#key">Getting a key</a></li><li><a href="/support.html#trial">Trial and purchase</a></li><li><a href="/support.html#problems">When something goes wrong</a></li><li><a href="mailto:support@framelight-studio.com">support@framelight-studio.com</a></li></ul></div>
+      <div><h3>Legal</h3><ul><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li></ul></div>
     </nav>
+    <p>© 2026 Framelight. For macOS 15 or later, on Apple silicon and Intel Macs.</p>
   </div>
 </footer>
 
