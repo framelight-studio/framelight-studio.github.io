@@ -139,23 +139,4 @@
     }, { threshold: [0, 0.5] }).observe(stage);
   }
   all('.whole, .show').forEach(show);
-
-  /* The row of parts that stays at the top says where you are */
-  (function () {
-    var row = document.querySelector('.along .wrap'), links = all('a', row);
-    if (!watch) return;
-    var parts = links.map(function (a) { return document.querySelector(a.hash); }), at = null, between = document.getElementById('sent');
-    function find() {
-      var line = innerHeight * 0.4, k = -1;
-      parts.forEach(function (p, i) { if (p.getBoundingClientRect().top <= line) k = i; });
-      if (between && k === parts.length - 2 && between.getBoundingClientRect().top <= line) k = -1;
-      if (k === at) return;
-      at = k;
-      links.forEach(function (a, i) { if (i === k) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
-      if (k >= 0 && row.scrollWidth > row.clientWidth) row.scrollTo({ left: links[k].offsetLeft - 60, behavior: calm ? 'auto' : 'smooth' });
-    }
-    var due = false;
-    addEventListener('scroll', function () { if (!due) { due = true; requestAnimationFrame(function () { due = false; find(); }); } }, { passive: true });
-    find();
-  })();
 })();

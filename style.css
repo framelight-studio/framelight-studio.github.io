@@ -97,7 +97,7 @@ a[href^="mailto:"] { white-space: nowrap; }
 .start .intro > p:first-child { font-size: clamp(18px, 1.5vw, 21px); line-height: 1.5; }
 .start .when { align-self: end; }
 /* Each film shows the app's whole window, and heading, film and buttons together never stand taller than the browser's window */
-.start, .show { --film: max(300px, (100vh - 270px) * 1.657); --film: max(300px, (100svh - 270px) * 1.657); }
+.start, .show { --film: max(300px, (100vh - 236px) * 1.657); --film: max(300px, (100svh - 236px) * 1.657); }
 .player { position: relative; overflow: hidden; aspect-ratio: 1760 / 1062; background: #0a0a0a; border-radius: clamp(6px, 0.95vw, 14px); box-shadow: 0 0 0 1px var(--line); }
 .player img, .player video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .player video { opacity: 0; pointer-events: none; }
@@ -119,14 +119,9 @@ a[href^="mailto:"] { white-space: nowrap; }
 .row .loud.off::before { width: 10px; height: 10px; border: 0; background: var(--tungsten); }
 .row .loud:hover { box-shadow: inset 0 0 0 1px var(--soft); }
 
-/* The row of parts that stays at the top */
-.along { position: sticky; top: 0; z-index: 20; margin-top: clamp(40px, 5vw, 76px); background: var(--black); border-block: 1px solid var(--line); }
-.along .wrap { display: flex; gap: 2px clamp(16px, 2.2vw, 34px); font-size: 16px; }
-.along a { padding: 14px 0 12px; border-bottom: 2px solid transparent; color: var(--soft); font-weight: 500; line-height: 1.4; text-decoration: none; white-space: nowrap; }
-.along a:hover { color: var(--light); }
-.along a[aria-current] { color: var(--light); border-color: var(--tungsten); }
-
-.show { padding-top: clamp(84px, 9.6vw, 148px); scroll-margin-top: -24px; }
+.show { padding-top: clamp(84px, 9.6vw, 148px); }
+/* A link to a part lands with its heading 56px from the top */
+.show, .list { scroll-margin-top: calc(56px - clamp(84px, 9.6vw, 148px)); }
 .side { display: grid; grid-template-columns: minmax(250px, 1fr) minmax(0, min(70%, var(--film))); grid-template-rows: auto 1fr; gap: 0 clamp(26px, 3.6vw, 56px); margin-top: clamp(26px, 3vw, 44px); }
 .side .picks { grid-row: 1 / span 2; }
 .side .player, .side .row { grid-column: 2; }
@@ -144,7 +139,7 @@ a[href^="mailto:"] { white-space: nowrap; }
 .picks .can:hover h3, .picks .now h3 { color: var(--light); }
 .picks .now p { color: #cbc8c4; }
 .cap, .rest { display: none; }
-.whole .picks { display: grid; grid-template-columns: minmax(max-content, 3.8fr) minmax(max-content, 6.3fr) minmax(max-content, 5.7fr) minmax(max-content, 11.9fr); gap: 10px; margin-top: 4px; }
+.whole .picks { display: grid; grid-template-columns: minmax(max-content, 4.5fr) minmax(max-content, 6.2fr) minmax(max-content, 5fr) minmax(max-content, 15.8fr); gap: 10px; margin-top: 4px; }
 .whole .picks li { padding: 16px 0 0; }
 .whole .picks li + li { margin-top: 0; }
 .whole .picks h3 { font-size: 18px; }
@@ -160,7 +155,7 @@ a[href^="mailto:"] { white-space: nowrap; }
 .studio .picks .can::before { background: var(--studio-line); }
 .studio .picks .can::after { background: var(--tungsten-ink); }
 .studio .row button:hover { color: var(--ink); }
-.list { padding-block: clamp(84px, 9.6vw, 148px) clamp(56px, 7vw, 110px); scroll-margin-top: -24px; }
+.list { padding-block: clamp(84px, 9.6vw, 148px) clamp(56px, 7vw, 110px); }
 .list .note { margin-top: 18px; max-width: 40em; color: var(--ink-soft); }
 .list > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(38px, 4.4vw, 64px) clamp(28px, 4vw, 64px); margin-top: clamp(34px, 4vw, 60px); }
 .list h3 { padding-top: 16px; border-top: 2px solid var(--ink); }
@@ -313,7 +308,7 @@ details p:not(:last-child) { padding-bottom: 12px; }
   .ready .rest { display: block; margin-top: 18px; }
   .rest h3 { font-size: 18px; }
   .rest p { color: var(--soft); }
-  .show, .list { scroll-margin-top: 0; }
+  .show, .list { scroll-margin-top: calc(28px - clamp(84px, 9.6vw, 148px)); }
 }
 @media (max-width: 940px) and (scripting: enabled) { .menu:not(.ready) nav { display: none; } }
 @media (max-width: 760px) {
@@ -326,7 +321,6 @@ details p:not(:last-child) { padding-bottom: 12px; }
   .whole .picks li { padding-top: 12px; }
   .whole .picks h3 { font-size: 16px; }
   .whole .row { min-height: 0; }
-  .along .wrap { overflow-x: auto; scrollbar-width: none; gap: 24px; }
   .list > div { grid-template-columns: minmax(0, 1fr); }
   .foot nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 20px; }
   .foot li a { padding-block: 10px; }
