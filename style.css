@@ -42,7 +42,7 @@ a[href^="mailto:"] { white-space: nowrap; }
 .top .menu .sub > summary::after { content: ""; display: block; width: 7px; height: 7px; margin: -4px 0 0; border-width: 0 1.5px 1.5px 0; border-color: currentColor; rotate: 45deg; }
 .top .menu .sub[open] > summary::after { margin-top: 4px; rotate: 225deg; }
 .panel { list-style: none; position: absolute; left: 0; top: calc(100% + 6px); width: 340px; padding: 10px; background: #131315; border: 1px solid var(--line); border-radius: 10px; }
-.panel.wide { width: 660px; display: grid; grid-template: repeat(4, auto) / 1fr 1fr; grid-auto-flow: column; }
+.panel.wide { width: 660px; display: grid; grid-template: repeat(5, auto) / 1fr 1fr; grid-auto-flow: column; }
 .panel a { display: block; padding: 11px 13px 12px; border-radius: 6px; text-decoration: none; font-size: 15px; line-height: 1.4; color: var(--soft); }
 .panel b { display: block; font-size: 16px; font-weight: 600; color: var(--light); }
 .panel a:hover { background: #222225; }
@@ -88,7 +88,7 @@ a[href^="mailto:"] { white-space: nowrap; }
 /* All the looks on one wall */
 .wall { position: relative; }
 .wall img { width: 100%; }
-.wall div { position: absolute; left: calc(100% * 3 / 18); top: calc(100% * 6 / 15); width: calc(100% * 7 / 18); height: calc(100% * 3 / 15); padding-inline: 2.1vw; display: flex; flex-direction: column; justify-content: center; }
+.wall div { position: absolute; left: calc(100% * 3 / 20); top: calc(100% * 5 / 14); width: calc(100% * 10 / 20); height: calc(100% * 3 / 14); padding-inline: 2.1vw; display: flex; flex-direction: column; justify-content: center; }
 .wall p { color: var(--soft); font-size: clamp(14px, 1.22vw, 19px); line-height: 1.42; margin-top: 0.7em; }
 
 /* The features page: the app at work. The choices stand on the left, the film they start on the right */
@@ -311,6 +311,7 @@ details p:not(:last-child) { padding-bottom: 12px; }
   .show, .list { scroll-margin-top: calc(28px - clamp(84px, 9.6vw, 148px)); }
 }
 @media (max-width: 940px) and (scripting: enabled) { .menu:not(.ready) nav { display: none; } }
+@media (max-width: 339px) { .text .first a[href^="mailto:"] { white-space: normal; overflow-wrap: anywhere; } }
 @media (max-width: 760px) {
   body { font-size: 17px; }
   .whole { max-width: none; }

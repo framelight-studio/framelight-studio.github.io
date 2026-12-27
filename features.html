@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=17">
+<link rel="stylesheet" href="style.css?v=18">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -36,8 +36,9 @@
             <li><a href="/features.html#board"><b>Board</b> <span>Your scenes and shots in order, as pictures or still as words.</span></a></li>
             <li><a href="/features.html#cast"><b>Cast, places and props</b> <span>Describe someone once and use them in every shot.</span></a></li>
             <li><a href="/features.html#frame"><b>Frame</b> <span>Make the picture for a shot, and paint over what is wrong.</span></a></li>
-            <li><a href="/features.html#looks"><b>Looks and settings</b> <span>249 looks and 389 settings, each picked by its picture.</span></a></li>
+            <li><a href="/features.html#looks"><b>Looks and settings</b> <span>250 looks and 390 settings, each picked by its picture.</span></a></li>
             <li><a href="/features.html#motion"><b>Motion</b> <span>Turn a picture or your words into a clip, and change it later.</span></a></li>
+            <li><a href="/features.html#suggest"><b>Suggest a Prompt</b> <span>Ask for the words of a frame or a clip, with fal.ai and kie.ai.</span></a></li>
             <li><a href="/features.html#sound"><b>Voices and music</b> <span>Lines to speak and music for a scene, with fal.ai and kie.ai.</span></a></li>
             <li><a href="/features.html#save"><b>The finished film</b> <span>Play a scene and save it as an MP4 file on your Mac.</span></a></li>
             <li><a href="/features.html#all"><b>All features</b> <span>The whole list, with a note where only some providers can do it.</span></a></li>
@@ -61,7 +62,7 @@
     </details>
   </div>
 </header>
-<script src="/menu.js?v=17"></script>
+<script src="/menu.js?v=18"></script>
 
 <main>
 <section class="start">
@@ -69,7 +70,7 @@
     <h1>Your whole film in one Mac app</h1>
     <div class="intro">
       <p>Framelight is a Mac app for making a film with AI, shot by shot: the plan, the pictures, the clips, the voices
-      and the music. Everything below is the app itself, with pictures and clips that were made in it. Only the waiting is cut out.</p>
+      and the music. Everything below is the app itself, with pictures and clips that were made in it. Only waiting and choosing a file are cut out.</p>
       <p class="when"><strong>Coming soon to the Mac App Store</strong>
       <span>Free to try for 7 days, then €39.99 once. No subscription.</span></p>
     </div>
@@ -93,7 +94,7 @@
         <li data-film="move" data-alt="A shot has been dragged to another place on the Board, and the shots around it moved over"><h3>Move a shot</h3>
           <p>Drag it to another place or into another scene. The film follows the order you see.</p></li>
         <li data-film="paste" data-alt="Thirteen shots in three scenes, made from a pasted list"><h3>Paste a list</h3>
-          <p>Already have a shot list? Every line becomes a shot, and every scene line a scene.</p></li>
+          <p>Every line of your shot list becomes a shot, every scene line a scene. A table from ChatGPT or Claude works too, with its shot sizes and lenses.</p></li>
       </ul>
       <figure class="player"><img src="img/app/move.webp" width="1760" height="1062" loading="lazy" alt="A shot has been dragged to another place on the Board, and the shots around it moved over"></figure>
     </div>
@@ -144,7 +145,7 @@
         <li data-film="light" data-alt="The list of lights with Moonlight picked"><h3>Light</h3>
           <p>49 kinds of light and weather, from one candle to a night city in the rain.</p></li>
         <li data-film="look" data-alt="A look has filled in the shot’s camera, film, light and color settings"><h3>Looks</h3>
-          <p>249 ready-made looks for camera, light, film and color, each set in one click. Your next frame then has it. Some also set a framing.</p></li>
+          <p>250 ready-made looks for camera, light, film and color. One click, and your next frame has it. Some also set a framing; the look Live&#8209;action anime sets only the style.</p></li>
       </ul>
       <figure class="player"><img src="img/app/framing.webp" width="1760" height="1062" loading="lazy" alt="A shot with two settings picked: waist up, at eye level"></figure>
     </div>
@@ -166,6 +167,24 @@
           <p>Have the whole clip drawn again, here as watercolor. The movement stays. Each provider has its own list of styles.</p></li>
       </ul>
       <figure class="player"><img src="img/app/animate.webp" width="1760" height="1062" loading="lazy" alt="The finished clip in the Motion view: a ball of fire has frozen and bursts into ice in front of a woman in a long coat"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="show" id="suggest">
+  <div class="wrap">
+    <h2>Stuck for words? Ask for a prompt</h2>
+    <div class="side">
+      <ul class="picks">
+        <li data-film="ideas" data-alt="The window Suggest a Prompt beside a frame, with three ideas; the third one now stands in the shot’s words"><h3>Three ideas</h3>
+          <p>Click Suggest a Prompt and send an empty message. Three ideas for your frame come back, and Use puts one in the box.</p></li>
+        <li data-film="like" data-alt="A prompt written after a video of a jump, now in the clip’s prompt box"><h3>From a video</h3>
+          <p>Add a video or a picture and ask for something similar. The prompt starts from your own frame and is written for the model you picked.</p></li>
+        <li data-film="ask" data-alt="The chat with a changed prompt and an answer to the question whether it fits in three seconds"><h3>Change it, or ask</h3>
+          <p>Say what should be different, or ask a question, as in any chat. It stays with the shot, so you can go on tomorrow.</p></li>
+        <li><p>You choose who answers: Claude, GPT or Gemini. The price stands on the button. This needs fal.ai or kie.ai. <a href="/providers.html">About the providers</a></p></li>
+      </ul>
+      <figure class="player"><img src="img/app/ideas.webp" width="1440" height="868" loading="lazy" alt="The window Suggest a Prompt beside a frame, with three ideas; the third one now stands in the shot’s words"></figure>
     </div>
   </div>
 </section>
@@ -210,7 +229,7 @@
       <div class="side">
         <ul class="picks">
           <li data-film="sent" data-alt="The words for a frame, opened for editing, with the model and its price below"><h3>Every word</h3>
-            <p>Read what is sent for a frame, a clip or music. Change it, or bring the app’s own words back.</p></li>
+            <p>Read what is sent for a frame, a clip, music or a suggested prompt. Change it, or bring the app’s own words back.</p></li>
           <li><h3>The price</h3>
             <p>It stands on the button before you click, and on every take afterwards.</p></li>
           <li><h3>A budget</h3>
@@ -229,7 +248,7 @@
       <div><h3>Plan</h3><ul>
         <li>Shots as cards or as a list, with notes</li>
         <li>Your own pictures and videos as shots</li>
-        <li>Shot lists from CSV, text and RTF files</li>
+        <li>Shot lists from CSV files, with scenes, shot sizes and lenses, or from text and RTF files</li>
         <li>A shot list from a few words about your idea <em>fal.ai</em></li>
       </ul></div>
       <div><h3>Cast, places and props</h3><ul>
@@ -246,6 +265,7 @@
         <li>Clothes from another picture</li>
         <li>A sketch turned into a frame</li>
         <li>Frames for many shots in one go, for one total price</li>
+        <li>Suggested prompts for a frame <em>fal.ai or kie.ai</em></li>
         <li>Twice the size <em>fal.ai or kie.ai</em></li>
       </ul></div>
       <div><h3>Clips</h3><ul>
@@ -254,6 +274,7 @@
         <li>Transitions between two shots</li>
         <li>Say what happens next, and the clip goes on</li>
         <li>Loops</li>
+        <li>Suggested prompts for a clip <em>fal.ai or kie.ai</em></li>
         <li>1080p from a finished clip <em>fal.ai or kie.ai</em></li>
         <li>Slow motion, new light, new shape, no background <em>fal.ai</em></li>
         <li>Cinema Studio with real camera settings <em>Higgsfield</em></li>
@@ -278,7 +299,7 @@
   <section class="wrap plain">
     <h2>Try all of it for 7 days</h2>
     <div>
-      <p>The download and the trial are free. After it, making new pictures, clips and sounds needs one purchase, €39.99.
+      <p>The download and the trial are free. After it, making new pictures, clips and sounds, and asking for prompts, needs one purchase, €39.99.
       There is no subscription. Planning, importing, playing and saving films stay free.</p>
       <p>The AI provider is paid directly, on your own account, in the trial too. <a href="/#price">More about the price</a></p>
       <p><strong>Coming soon to the Mac App Store</strong></p>
@@ -313,7 +334,7 @@
   <div class="wrap foot">
     <nav aria-label="All pages">
       <div><h3>Framelight</h3><ul><li><a href="/features.html" aria-current="page">All features</a></li><li><a href="/providers.html">AI providers</a></li><li><a href="/#price">Price</a></li><li><a href="/#questions">Questions</a></li></ul></div>
-      <div><h3>Features</h3><ul><li><a href="/features.html#board">Board</a></li><li><a href="/features.html#cast">Cast, places and props</a></li><li><a href="/features.html#frame">Frame</a></li><li><a href="/features.html#looks">Looks and settings</a></li><li><a href="/features.html#motion">Motion</a></li><li><a href="/features.html#sound">Voices and music</a></li><li><a href="/features.html#save">The finished film</a></li></ul></div>
+      <div><h3>Features</h3><ul><li><a href="/features.html#board">Board</a></li><li><a href="/features.html#cast">Cast, places and props</a></li><li><a href="/features.html#frame">Frame</a></li><li><a href="/features.html#looks">Looks and settings</a></li><li><a href="/features.html#motion">Motion</a></li><li><a href="/features.html#suggest">Suggest a Prompt</a></li><li><a href="/features.html#sound">Voices and music</a></li><li><a href="/features.html#save">The finished film</a></li></ul></div>
       <div><h3>Help</h3><ul><li><a href="/support.html#start">Your first film</a></li><li><a href="/support.html#key">Getting a key</a></li><li><a href="/support.html#trial">Trial and purchase</a></li><li><a href="/support.html#problems">When something goes wrong</a></li><li><a href="mailto:support@framelight-studio.com">support@framelight-studio.com</a></li></ul></div>
       <div><h3>Legal</h3><ul><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li></ul></div>
     </nav>
@@ -321,6 +342,6 @@
   </div>
 </footer>
 
-<script src="features.js?v=17"></script>
+<script src="features.js?v=18"></script>
 </body>
 </html>
