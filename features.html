@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=18">
+<link rel="stylesheet" href="style.css?v=19">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -38,7 +38,7 @@
             <li><a href="/features.html#frame"><b>Frame</b> <span>Make the picture for a shot, and paint over what is wrong.</span></a></li>
             <li><a href="/features.html#looks"><b>Looks and settings</b> <span>250 looks and 390 settings, each picked by its picture.</span></a></li>
             <li><a href="/features.html#motion"><b>Motion</b> <span>Turn a picture or your words into a clip, and change it later.</span></a></li>
-            <li><a href="/features.html#suggest"><b>Suggest a Prompt</b> <span>Ask for the words of a frame or a clip, with fal.ai and kie.ai.</span></a></li>
+            <li><a href="/features.html#suggest"><b>Suggest a Prompt</b> <span>One click writes the words of a frame or a clip, with fal.ai and kie.ai.</span></a></li>
             <li><a href="/features.html#sound"><b>Voices and music</b> <span>Lines to speak and music for a scene, with fal.ai and kie.ai.</span></a></li>
             <li><a href="/features.html#save"><b>The finished film</b> <span>Play a scene and save it as an MP4 file on your Mac.</span></a></li>
             <li><a href="/features.html#all"><b>All features</b> <span>The whole list, with a note where only some providers can do it.</span></a></li>
@@ -62,7 +62,7 @@
     </details>
   </div>
 </header>
-<script src="/menu.js?v=18"></script>
+<script src="/menu.js?v=19"></script>
 
 <main>
 <section class="start">
@@ -142,7 +142,7 @@
       <ul class="picks">
         <li data-film="framing" data-alt="A shot with two settings picked: waist up, at eye level"><h3>Framing</h3>
           <p>How close, from where, and which way people look. Each choice has a picture, so you need no film school words.</p></li>
-        <li data-film="light" data-alt="The list of lights with Moonlight picked"><h3>Light</h3>
+        <li data-film="light" data-alt="The shot’s lighting, set to Moonlight"><h3>Light</h3>
           <p>49 kinds of light and weather, from one candle to a night city in the rain.</p></li>
         <li data-film="look" data-alt="A look has filled in the shot’s camera, film, light and color settings"><h3>Looks</h3>
           <p>250 ready-made looks for camera, light, film and color. One click, and your next frame has it. Some also set a framing; the look Live&#8209;action anime sets only the style.</p></li>
@@ -173,18 +173,18 @@
 
 <section class="show" id="suggest">
   <div class="wrap">
-    <h2>Stuck for words? Ask for a prompt</h2>
+    <h2>Stuck for words? One click writes the prompt</h2>
     <div class="side">
       <ul class="picks">
-        <li data-film="ideas" data-alt="The window Suggest a Prompt beside a frame, with three ideas; the third one now stands in the shot’s words"><h3>Three ideas</h3>
-          <p>Click Suggest a Prompt and send an empty message. Three ideas for your frame come back, and Use puts one in the box.</p></li>
+        <li data-film="click" data-alt="The prompt box of a clip: a few typed words have become a whole prompt, with Undo below it"><h3>One click</h3>
+          <p>Type a few words, or none, and click Suggest a Prompt. The prompt lands in the box, written for the model you picked. Undo brings your own words back.</p></li>
+        <li data-film="change" data-alt="The words for a frame, written again after one line about what should change"><h3>Say what to change</h3>
+          <p>One line below the box is enough, also about what went wrong in the last clip. Or click Another One.</p></li>
         <li data-film="like" data-alt="A prompt written after a video of a jump, now in the clip’s prompt box"><h3>From a video</h3>
-          <p>Add a video or a picture and ask for something similar. The prompt starts from your own frame and is written for the model you picked.</p></li>
-        <li data-film="ask" data-alt="The chat with a changed prompt and an answer to the question whether it fits in three seconds"><h3>Change it, or ask</h3>
-          <p>Say what should be different, or ask a question, as in any chat. It stays with the shot, so you can go on tomorrow.</p></li>
-        <li><p>You choose who answers: Claude, GPT or Gemini. The price stands on the button. This needs fal.ai or kie.ai. <a href="/providers.html">About the providers</a></p></li>
+          <p>Add a video or a picture to go by. The prompt still starts from your own frame.</p></li>
+        <li><p>For questions there is a chat that stays with the shot. There you also choose who writes: Claude, GPT or Gemini. The price stands on the button. This needs fal.ai or kie.ai. <a href="/providers.html">About the providers</a></p></li>
       </ul>
-      <figure class="player"><img src="img/app/ideas.webp" width="1440" height="868" loading="lazy" alt="The window Suggest a Prompt beside a frame, with three ideas; the third one now stands in the shot’s words"></figure>
+      <figure class="player"><img src="img/app/click.webp" width="1760" height="1062" loading="lazy" alt="The prompt box of a clip: a few typed words have become a whole prompt, with Undo below it"></figure>
     </div>
   </div>
 </section>
@@ -194,9 +194,9 @@
     <h2>Give them a voice, and the scene its music</h2>
     <div class="side">
       <ul class="picks">
-        <li data-film="say" data-heard="9" data-alt="An old lighthouse keeper, speaking the typed line"><h3>A line to speak</h3>
+        <li data-film="say" data-heard="8.8" data-alt="An old lighthouse keeper, speaking the typed line"><h3>A line to speak</h3>
           <p>Type it and pick a voice, or record your own. The lips move with the words.</p></li>
-        <li data-film="music" data-heard="9.3" data-alt="The scene playing with its new music below the clips"><h3>Music</h3>
+        <li data-film="music" data-heard="10.3" data-alt="The scene playing with its new music below the clips"><h3>Music</h3>
           <p>Describe it and have it made for the scene, or use your own file. It gets quieter under the lines you add.</p></li>
         <li><p>Making voices and music needs fal.ai or kie.ai. <a href="/providers.html">About the providers</a></p></li>
       </ul>
@@ -342,6 +342,6 @@
   </div>
 </footer>
 
-<script src="features.js?v=18"></script>
+<script src="features.js?v=19"></script>
 </body>
 </html>
