@@ -17,6 +17,7 @@
     s.addEventListener('toggle', function () {
       if (s.open && !small.matches) subs.forEach(function (o) { if (o !== s) o.open = false; });
     });
+    s.addEventListener('focusout', function (e) { if (!small.matches && e.relatedTarget && !s.contains(e.relatedTarget)) s.open = false; });
   });
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a');

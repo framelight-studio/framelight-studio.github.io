@@ -4,6 +4,8 @@
 (function () {
   var calm = matchMedia('(prefers-reduced-motion: reduce)').matches || !!(navigator.connection && navigator.connection.saveData);
   var watch = 'IntersectionObserver' in window;
+  /* Phones get smaller films */
+  var folder = matchMedia('(max-width: 760px)').matches ? 'media/app/small/' : 'media/app/';
   function all(q, el) { return [].slice.call((el || document).querySelectorAll(q)); }
   function make(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
   function button(cls, text, click) { var b = make('button', cls, text); b.type = 'button'; b.onclick = click; return b; }
@@ -47,7 +49,7 @@
 
     function name(i) { return whole ? 'hero' : picks[i].dataset.film; }
     function load() {
-      var src = 'media/app/' + name(now) + '.mp4';
+      var src = folder + name(now) + '.mp4';
       if (loaded !== src) { loaded = src; done = false; film.src = src; }
       film.preload = 'auto';
     }
@@ -55,7 +57,8 @@
       load();
       if (done) { film.currentTime = 0; done = false; }
       var p = film.play();
-      if (p) p.catch(function () { if (film.paused) words(); });
+      /* Low Power Mode and some browser settings refuse to start a film by themselves: then the round Play button shows */
+      if (p) p.catch(function (e) { if (e.name === 'NotAllowedError') held = true; if (film.paused) words(); });
     }
     /* The picture under the film changes only once the new film shows, so nothing flashes in between */
     function result() {
@@ -69,6 +72,7 @@
       var begun = stage.classList.contains('on');
       again.textContent = !film.paused ? 'Pause' : done ? 'Play again' : 'Play';
       again.hidden = !begun;
+      if (begun && document.activeElement === big) again.focus();
       full.hidden = !begun || !canFill(film);
       big.hidden = begun || !film.paused || !held;
       loud.textContent = film.muted ? 'Play with sound' : 'Turn the sound off';

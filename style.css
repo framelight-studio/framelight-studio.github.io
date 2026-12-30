@@ -46,10 +46,25 @@ a[href^="mailto:"] { white-space: nowrap; }
 .panel a { display: block; padding: 11px 13px 12px; border-radius: 6px; text-decoration: none; font-size: 15px; line-height: 1.4; color: var(--soft); }
 .panel b { display: block; font-size: 16px; font-weight: 600; color: var(--light); }
 .panel a:hover { background: #222225; }
-.menu .soon { margin-left: auto; font-size: 15px; color: var(--soft); }
+.menu .soon { margin-left: auto; font-size: 15px; color: var(--soft); text-decoration: none; }
+.menu .soon:hover { color: var(--light); }
+.menu .buy { margin-left: auto; padding: 9px 16px; border-radius: 8px; font-size: 15px; }
+
+/* Buttons: one filled in each view, the others outlined */
+.btn { display: inline-block; padding: 13px 22px; border-radius: 10px; background: var(--tungsten); color: #1a0d05; font-size: 17px; font-weight: 640; line-height: 1.3; text-decoration: none; }
+.btn:hover { background: #ff8d50; }
+.btn.dark { background: var(--ink); color: #fff; }
+.btn.dark:hover { background: #2c353a; }
+.btn.line { background: none; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; }
+.btn.line:hover { background: rgb(20 24 27 / .07); }
 
 /* The film: the page's one moving thing, lit when the page opens */
-.opening h1 { padding-block: clamp(20px, 3.2vw, 46px) clamp(22px, 2.7vw, 40px); }
+.opening h1 { padding-block: clamp(16px, 2vw, 30px) clamp(18px, 2vw, 30px); }
+.pitch { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 22px clamp(32px, 5vw, 80px); align-items: start; padding-bottom: clamp(24px, 2.8vw, 40px); }
+.pitch > p { font-size: clamp(18px, 1.6vw, 22px); line-height: 1.45; text-wrap: pretty; }
+.get { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
+.get small { flex-basis: 100%; font-size: 15px; line-height: 1.5; color: var(--soft); text-wrap: pretty; }
+.get small b { font-weight: 620; color: var(--light); }
 .film { position: relative; background: #0a0a0a; }
 .film video { width: 100%; aspect-ratio: 1600 / 670; object-fit: cover; animation: lit 1.5s 0.15s cubic-bezier(.2, .7, .2, 1) backwards; }
 .film i { position: absolute; width: clamp(16px, 2.2vw, 32px); aspect-ratio: 1; border: 0 solid var(--tungsten); --in: clamp(12px, 1.7vw, 26px); }
@@ -58,7 +73,7 @@ a[href^="mailto:"] { white-space: nowrap; }
 .film i:nth-of-type(3) { left: var(--in); bottom: var(--in); border-width: 0 0 3px 3px; }
 .film i:nth-of-type(4) { right: var(--in); bottom: var(--in); border-width: 0 3px 3px 0; }
 @keyframes lit { from { opacity: 0; filter: brightness(0.2); } }
-.under { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 14px; color: var(--soft); font-size: 15px; }
+.under { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 14px clamp(56px, 6vw, 90px); color: var(--soft); font-size: 15px; }
 .under button { font: inherit; color: var(--soft); background: none; border: 0; padding: 6px 0; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; white-space: nowrap; }
 .under button:hover { color: var(--light); }
 
@@ -66,7 +81,7 @@ a[href^="mailto:"] { white-space: nowrap; }
 .intro > p:first-child { font-size: clamp(20px, 2vw, 28px); line-height: 1.42; letter-spacing: -0.008em; text-wrap: pretty; }
 .when { align-self: start; font-size: 17px; line-height: 1.5; border-left: 3px solid var(--tungsten); padding-left: 20px; }
 .when strong { display: block; font-weight: 620; font-size: 21px; line-height: 1.3; margin-bottom: 6px; }
-.when span { color: var(--soft); }
+.when span { display: block; color: var(--soft); text-wrap: balance; }
 
 /* One actress, four parts */
 .lead { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 20px clamp(32px, 5vw, 80px); align-items: end; padding-bottom: clamp(30px, 3.6vw, 54px); }
@@ -75,20 +90,26 @@ a[href^="mailto:"] { white-space: nowrap; }
 .parts img { width: 100%; aspect-ratio: 900 / 1197; object-fit: cover; }
 .parts figcaption { padding: 14px 14px 0 var(--gutter); color: var(--soft); font-size: 16px; line-height: 1.4; }
 .parts figure + figure figcaption { padding-left: 14px; }
+.cast { padding-bottom: clamp(80px, 10vw, 150px); }
 
 /* The app */
-.app { padding-block: clamp(96px, 12vw, 190px) clamp(60px, 8vw, 120px); }
+.app { padding-block: 0 clamp(60px, 8vw, 120px); }
 .view + .view { margin-top: clamp(76px, 9vw, 140px); }
 .view .said { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 4fr) minmax(0, 5fr); gap: 10px clamp(20px, 3vw, 48px); padding-top: 26px; }
 .view h3 { font-size: 24px; }
-.view .said > p:first-of-type { font-weight: 560; }
+.view .said > p:first-of-type { font-weight: 560; text-wrap: balance; }
 .view .said > p:last-of-type { color: var(--soft); }
 .shot { border-radius: clamp(6px, 0.95vw, 14px); width: 100%; box-shadow: 0 0 0 1px var(--line); }
+
+/* A whole film, from its page of script */
+.whole-film { padding-block: clamp(40px, 5vw, 80px) clamp(90px, 11vw, 170px); scroll-margin-top: 20px; }
+.whole-film video { width: 100%; max-width: max(300px, (100svh - 150px) * 16 / 9); margin-inline: auto; background: #0a0a0a; border-radius: clamp(6px, 0.95vw, 14px); box-shadow: 0 0 0 1px var(--line); }
 
 /* All the looks on one wall */
 .wall { position: relative; }
 .wall img { width: 100%; }
 .wall div { position: absolute; left: calc(100% * 3 / 20); top: calc(100% * 5 / 14); width: calc(100% * 10 / 20); height: calc(100% * 3 / 14); padding-inline: 2.1vw; display: flex; flex-direction: column; justify-content: center; }
+.wall h2 { font-size: clamp(30px, 3.1vw, 54px); }
 .wall p { color: var(--soft); font-size: clamp(14px, 1.22vw, 19px); line-height: 1.42; margin-top: 0.7em; }
 
 /* The features page: the app at work. The choices stand on the left, the film they start on the right */
@@ -176,6 +197,11 @@ a[href^="mailto:"] { white-space: nowrap; }
 .price h2 { font-size: clamp(44px, 6.4vw, 96px); line-height: 1; }
 .price .say p { margin-top: 24px; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.5; text-wrap: pretty; }
 .price .soon { font-weight: 620; }
+.shops { list-style: none; display: grid; gap: 20px; margin-top: 30px; }
+.shops b { font-weight: 620; font-size: 19px; }
+.shops span { display: block; margin-top: 8px; font-size: 16px; line-height: 1.45; text-wrap: pretty; }
+.shops b + span { margin-top: 2px; }
+.price .say .fine { font-size: 15px; }
 
 .plain { padding-block: clamp(56px, 7vw, 110px); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px clamp(32px, 7vw, 120px); }
 .plain + .plain { border-top: 1px solid var(--studio-line); }
@@ -200,6 +226,7 @@ details p:not(:last-child) { padding-bottom: 12px; }
 .stage h2 { display: contents; }
 .stage h2 span { width: 34%; font-size: clamp(24px, 3.1vw, 46px); line-height: 1.1; }
 .stage h2 span + span { text-align: right; }
+.stage .last { position: absolute; inset: auto 0 clamp(28px, 4vw, 60px); text-align: center; }
 /* The footer: every page in four columns */
 .foot { padding-block: clamp(40px, 4.4vw, 68px) 30px; font-size: 16px; color: #c3bab0; }
 .foot nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px 28px; }
@@ -208,6 +235,9 @@ details p:not(:last-child) { padding-bottom: 12px; }
 .foot li a { display: inline-block; padding-block: 5px; line-height: 1.4; text-decoration: none; }
 .foot li a:hover { color: #fff; text-decoration: underline; }
 .foot p { margin-top: clamp(36px, 4vw, 60px); font-size: 15px; }
+
+/* Only for screen readers */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* The other pages: built like the light part of the start page, with the heading on the left and the words on the right */
 .text { background: var(--studio); color: var(--ink); }
@@ -223,6 +253,8 @@ details p:not(:last-child) { padding-bottom: 12px; }
 .text .plain .first { font-size: clamp(20px, 1.75vw, 25px); line-height: 1.4; color: var(--ink); }
 .text .plain ul { padding-left: 1.15em; margin-block: 14px 16px; color: var(--ink-soft); }
 .text .plain li + li { margin-top: 6px; }
+.text .plain > div > h3 { margin-top: 30px; }
+.text .plain > div > h3 + p { margin-top: 8px; }
 .jump { display: flex; flex-wrap: wrap; gap: 6px 26px; margin-top: 22px; }
 .jump a { font-weight: 620; }
 
@@ -230,7 +262,8 @@ details p:not(:last-child) { padding-bottom: 12px; }
 .text .steps { list-style: none; counter-reset: step; max-width: 41em; }
 .steps li { counter-increment: step; position: relative; padding-left: 38px; color: var(--ink-soft); text-wrap: pretty; }
 .steps li::before { content: counter(step); position: absolute; left: 0; font-weight: 620; color: var(--tungsten-ink); }
-.steps li + li { margin-top: 16px; }
+.text .plain .steps li + li { margin-top: 14px; }
+.text .plain p + .steps { margin-block: 20px; }
 
 /* Getting a key: the providers side by side, as the app shows them */
 .keys { border-top: 1px solid var(--studio-line); padding-bottom: clamp(44px, 5vw, 84px); scroll-margin-top: 8px; }
@@ -261,6 +294,8 @@ details p:not(:last-child) { padding-bottom: 12px; }
 @media (max-width: 1080px) {
   .wall div { position: static; width: auto; height: auto; padding: 0 var(--gutter) 26px; }
   .wall p { font-size: 17px; max-width: 34em; }
+  .lead { align-items: start; }
+  .lead p { padding-top: 4px; }
 }
 /* Small windows and phones: one Menu button with the same four entries, one below the other; Features and Help open their list in place */
 @media (max-width: 940px) {
@@ -280,6 +315,7 @@ details p:not(:last-child) { padding-bottom: 12px; }
   .panel a:hover { background: none; }
   .panel span { display: none; }
   .menu .soon { display: block; margin: 22px 0 0; }
+  .menu .buy { display: block; margin: 22px 0 0; padding: 13px 22px; border-radius: 10px; font-size: 17px; text-align: center; }
 }
 /* The features page: the choices become a row of buttons above the film, and the sentence of the chosen one stands below */
 @media (max-width: 940px) {
@@ -295,6 +331,7 @@ details p:not(:last-child) { padding-bottom: 12px; }
   .ready .side .can h3 { font-size: 16px; }
   .ready .side .can button { padding: 11px 16px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--line); }
   .ready .side .can button::before { content: none; }
+  .ready .side .can button:focus-visible { outline-offset: -6px; border-radius: 999px; }
   .ready .side .now button { box-shadow: inset 0 0 0 2px var(--tungsten); }
   .ready .side .picks li:not(.can) { display: none; }
   .ready .cap { display: block; color: var(--soft); min-height: 3.1em; margin-top: 10px; }
@@ -311,6 +348,12 @@ details p:not(:last-child) { padding-bottom: 12px; }
   .show, .list { scroll-margin-top: calc(28px - clamp(84px, 9.6vw, 148px)); }
 }
 @media (max-width: 940px) and (scripting: enabled) { .menu:not(.ready) nav { display: none; } }
+@media (max-width: 940px) and (scripting: none) {
+  .top .wrap { flex-wrap: wrap; padding-top: 14px; }
+  .menu { flex: 1 0 100%; }
+  .menu > summary { display: none !important; }
+  .menu nav { position: static; padding: 0 0 20px; max-height: none; border: 0; }
+}
 @media (max-width: 339px) { .text .first a[href^="mailto:"] { white-space: normal; overflow-wrap: anywhere; } }
 @media (max-width: 760px) {
   body { font-size: 17px; }
@@ -328,14 +371,15 @@ details p:not(:last-child) { padding-bottom: 12px; }
   .under button { padding: 11px 0 11px 16px; }
   .two, .three { grid-template-columns: minmax(0, 1fr); }
   .film video { aspect-ratio: 4 / 5; }
-  .intro, .lead, .plain { grid-template-columns: minmax(0, 1fr); }
+  .intro, .pitch, .lead, .plain { grid-template-columns: minmax(0, 1fr); }
+  .btn { display: block; text-align: center; }
+  .get .btn { flex: 1 0 100%; }
+  .stage .last { padding-inline: var(--gutter); }
   .parts { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 26px; }
   .parts figcaption { padding-inline: var(--gutter) 10px; font-size: 15px; }
   .parts figure + figure figcaption { padding-left: 12px; }
   .parts figure:nth-child(3) figcaption { padding-left: var(--gutter); }
   .view .said { grid-template-columns: minmax(0, 1fr); padding-top: 18px; }
-  .pan { overflow-x: auto; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scrollbar-width: none; }
-  .pan .shot { width: 760px; max-width: none; }
   .price { min-height: 0; background: linear-gradient(#aab2b6, #c0c9cd); display: block; }
   .price .wrap { padding-block: 60px 0; }
   .price .say { max-width: none; }
